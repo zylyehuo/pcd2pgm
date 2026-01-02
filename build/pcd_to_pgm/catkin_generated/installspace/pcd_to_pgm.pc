@@ -1,0 +1,8 @@
+prefix=/home/reallab/pcd2pgm_ws/install
+
+Name: pcd_to_pgm
+Description: Description of pcd_to_pgm
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,2 @@
+pcd_to_pgm
+-DCATKIN_DEVEL_PREFIX=/home/reallab/pcd2pgm_ws/devel -DCMAKE_INSTALL_PREFIX=/home/reallab/pcd2pgm_ws/install -G Unix Makefiles

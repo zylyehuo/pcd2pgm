@@ -1,0 +1,8 @@
+cd ~/pcd2pgm/pcd2pgm_ws/map/custom
+
+chmod +x pgm_to_gazebo.py
+
+python3 pgm_to_gazebo.py drone_map_01.pgm drone_map_01.world 0.05 2.0 0.1
+
+gazebo drone_map_01.world
+

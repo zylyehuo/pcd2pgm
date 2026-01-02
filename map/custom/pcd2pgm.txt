@@ -1,0 +1,5 @@
+cd /home/reallab/pcd2pgm_ws
+
+source devel/setup.bash
+
+rosrun pcd_to_pgm pcd_to_pgm_node map/custom/drone_map_01.pcd map/custom/drone_map_01 0.05 0.1 2.0
